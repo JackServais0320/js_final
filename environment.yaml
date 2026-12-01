@@ -1,0 +1,15 @@
+name: js_final
+channels:
+  - conda-forge
+  - bioconda
+  - defaults
+dependencies:
+  - fastqc=0.12.1=hdfd78af_0
+  - cutadapt=4.9=py312hf67a6ed_0
+  - multiqc=1.17=pyhdfd78af_1
+  - star=2.7.10b=h9ee0642_0
+  - samtools=1.6=hc3601fc_10
+  - picard=3.2.0=hdfd78af_0
+  - parallel-fastq-dump=0.6.7=pyhdfd78af_0
+  - yaml=0.2.5=h7f98852_2
+  - ipykernel=6.29.5=pyh3099207_0
